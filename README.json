@@ -306,8 +306,8 @@
                 "id": 47279130,
                 "language": "TeX",
                 "license": "MIT",
-                "last_commit": "2026-11-25T19:21:58Z",
-                "open_issues": 372,
+                "last_commit": "2026-12-01T22:55:21Z",
+                "open_issues": 365,
                 "owner": "zcash",
                 "repo": "zips",
                 "stars": 315,
@@ -347,7 +347,7 @@
             "open_issues": 0,
             "owner": "matter-labs-archive",
             "repo": "awesome-zero-knowledge-proofs",
-            "stars": 5844,
+            "stars": 5845,
             "topics": [
               "explaining-snarks",
               "knowledge-proofs",
@@ -384,7 +384,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:46:54.461Z",
+    "last_updated": "2026-12-02T12:31:53.222Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of privacy on blockchains resources",
