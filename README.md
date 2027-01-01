@@ -70,7 +70,7 @@ This is a combination of papers and articles that cover various aspects of block
 
 ### Blockchains with private smart contracts
 
-* [DarkFi](https://github.com/darkrenaissance/darkfi) ⭐ 1,392 | 🐛 54 | 🌐 Rust | 📅 2026-10-19
+* [DarkFi](https://github.com/darkrenaissance/darkfi) ⭐ 1,397 | 🐛 55 | 🌐 Rust | 📅 2026-12-31
 * [ZkVM](https://github.com/stellar/slingshot/blob/main/zkvm/README.md) ⚠️ Archived
 * [One-time, zero sum ring signature](https://github.com/cfromknecht/OZcoin/blob/master/whitepaper/zerosum.pdf) ⭐ 6 | 🐛 0 | 🌐 Go | 📅 2016-01-19
 * [Zexe](https://eprint.iacr.org/2018/962.pdf)
@@ -103,7 +103,7 @@ This is a combination of papers and articles that cover various aspects of block
 ## Privacy Preserving Light Client Designs
 
 * [ZLiTE](https://eprint.iacr.org/2018/1024.pdf)
-* [Neutrino](https://github.com/lightninglabs/neutrino) ⭐ 981 | 🐛 46 | 🌐 Go | 📅 2026-11-25
+* [Neutrino](https://github.com/lightninglabs/neutrino) ⭐ 981 | 🐛 47 | 🌐 Go | 📅 2026-12-21
 * [BiTE](https://www.usenix.org/system/files/sec19fall_matetic_prepub.pdf)
 
 ## Economics of Privacy Blockchains
@@ -161,12 +161,12 @@ This is a combination of papers and articles that cover various aspects of block
 
 ### [Monero](https://www.getmonero.org/)
 
-* [Mastering Monero](https://github.com/monerobook/monerobook) ⭐ 304 | 🐛 31 | 📅 2024-04-06
+* [Mastering Monero](https://github.com/monerobook/monerobook) ⭐ 306 | 🐛 31 | 📅 2024-04-06
 * [Zero to Monero](https://ww.getmonero.org/library/Zero-to-Monero-1-0-0.pdf)
 
 ### [Zcash](https://z.cash/)
 
-* [Zcash Protocol Specification](https://github.com/zcash/zips/blob/master/protocol/protocol.pdf) ⭐ 315 | 🐛 365 | 🌐 TeX | 📅 2026-12-01
+* [Zcash Protocol Specification](https://github.com/zcash/zips/blob/master/protocol/protocol.pdf) ⭐ 320 | 🐛 415 | 🌐 TeX | 📅 2026-12-30
 
 ### [Dash](https://www.dash.org/)
 
@@ -206,10 +206,10 @@ This is a combination of papers and articles that cover various aspects of block
 ## Related Lists
 
 * [Awesome Zero-Knowledge Proofs](https://github.com/matter-labs/awesome-zero-knowledge-proofs) ⚠️ Archived
-* [Awesome ZK](https://github.com/ventali/awesome-zk) ⭐ 1,596 | 🐛 9 | 📅 2024-10-15
+* [Awesome ZK](https://github.com/ventali/awesome-zk) ⭐ 1,595 | 🐛 10 | 📅 2024-10-15
 * [Zero-Knowledge Started Pack](https://ethresear.ch/t/zero-knowledge-proofs-starter-pack/4519/2)
 * [Zero Knowledge papers](zkp.science)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
